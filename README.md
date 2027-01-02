@@ -1,36 +1,48 @@
+
 # Moroccan Stock Market Analysis
 
 ## About the Project
 
-This is an independent academic project focused on the quantitative analysis of selected stocks listed on the Casablanca Stock Exchange.
+An independent academic project focused on the quantitative analysis of selected stocks listed on the Casablanca Stock Exchange (Bourse de Casablanca).
 
-The objective is to study historical stock performance, assess financial risk and explore portfolio management concepts using real market data.
+This project aims to evaluate historical stock performance, measure investment risk, and explore portfolio management strategies through quantitative financial analysis.
 
-## Stocks Studied
+## Stocks Analyzed
 
-- CTM
-- Bank of Africa (BOA)
-- Itissalat Al-Maghrib (IAM)
+- **CTM**
+- **Bank of Africa (BOA)**
+- **Itissalat Al-Maghrib (IAM)**
 
-## Analysis Objectives
+## Key Areas of Analysis
 
-- Historical return analysis
-- Risk and volatility measurement
-- Comparative stock performance
+- Historical stock returns and performance evaluation
+- Risk measurement and volatility analysis
+- Covariance and correlation analysis
 - Portfolio construction and diversification
-- Risk-return assessment
+- Risk-return trade-off assessment
+- Efficient Frontier analysis
+- Sharpe Ratio evaluation
 
-## Tools & Methods
+## Tools & Technical Skills
 
 - Microsoft Excel
-- Quantitative analysis
-- Financial mathematics
-- Portfolio management
+- Financial Mathematics
+- Quantitative Financial Analysis
+- Portfolio Management
+- Risk and Return Analysis
+
+## Project Structure
+
+- `Methodologie/` — Analytical approach and methodology
+- `Resultats/` — Analysis results and findings
+- Excel workbook — Financial calculations and quantitative analysis
+- PowerPoint presentation — Project presentation
+- Word report — Academic documentation
 
 ## Project Status
 
-Academic personal project — work in progress.
+Academic Personal Project — Work in Progress.
 
-## Author
+---
 
-Israe Najdi
+*Exploring financial markets through data, quantitative methods, and investment analysis.*
